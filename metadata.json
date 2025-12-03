@@ -1,0 +1,8 @@
+{
+  "name": "Phos Lens 3D",
+  "description": "Interactive photorealistic 3D lens configurator with AI optical advisor and AR try-on.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
